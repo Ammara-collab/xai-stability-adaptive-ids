@@ -1,4 +1,4 @@
-# Evaluating Explanation Stability in Concept-Drift-Adaptive Intrusion Detection for Lightweight IoT Devices
+# Evaluating Explanation Stability in Lightweight Concept-Drift-Adaptive Intrusion Detection for IoT Devices
 
 MS thesis research — Ammara Ali Ahmed, Department of Computer Science, University of Okara (2025–2027). Supervisor: Ms. Ifrah Pervaz.
 
@@ -8,7 +8,7 @@ IoT attacks keep changing (concept drift), so an intrusion detection system must
 
 ## What's in this repo (so far)
 
-- `synopsis/Research_Synopsis_Updated_Oct2026.docx` — the approved research synopsis (submitted to the department, 7 October 2026).
+- `synopsis/Research_Synopsis_Updated_Dec2026.docx` — the approved research synopsis (submitted to the department, 7 October 2026; title revised December 2026).
 - `abstract/ICAIS2026_Abstract_AmmaraAliAhmed.docx` — conference abstract summarising the experiments and headline results (November 2026).
 - `code/` — the experiment pipelines (Python: Hoeffding Tree + ADWIN drift detection, TreeSHAP + LIME, Kendall's τ and top-k Jaccard stability metrics) and `requirements.txt`.
 - `results/` — result files for all three runs: `run1/` (binary, 3 files), `family/` (binary, all 13 files: benign + 8 DDoS floods + 5 Recon), `rq3/` (multiclass, 14 classes) — stability tables, window accuracy, drift logs and summaries.
